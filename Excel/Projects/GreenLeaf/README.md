@@ -59,7 +59,6 @@ To analyze sales, retailer performance, salesperson achievement, product perform
 - No discontinued or stopped-selling product could be identified from the available data.
 
 ## Limitations
-- One missing SKU requires further verification.
 - 17 Delivered orders with missing Cases were excluded from sales KPIs.
 - Four returns recorded in January 2026 were retained and excluded from the 2024–2025 analysis.
 - Missing salesperson IDs were classified as Unassigned.
