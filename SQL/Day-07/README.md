@@ -44,6 +44,7 @@ SELECT COUNT(*) FROM transactions;
 
 ## 4. Answers to 5 Questions
 
+
 ### Q1. How many branches and cities are there?
 
 
@@ -137,6 +138,7 @@ Based on the `DESCRIBE transactions` output:
 | Numeric | BIGINT, DECIMAL(12,2) |
 
 | Text | VARCHAR(12), VARCHAR(6), VARCHAR(10), VARCHAR(20) |
+
 
 ### Q5. Explain one loan record.
 
