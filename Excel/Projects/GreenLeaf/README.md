@@ -41,7 +41,7 @@ To analyze sales, retailer performance, salesperson achievement, product perform
 - Category-wise Yearly Sales Comparison
 - Interactive slicers for Year, Category, Town, Salesperson, and other available fields.
 
-![GreenLeaf Dashboard](https://github.com/srideviv20/sridevi-v-da-ai/raw/main/Excel/Projects/GreenLeaf/Excel/Projects/GreenLeaf/GreenLeaf_Dashboard.png)
+![GreenLeaf Dashboard](https://github.com/srideviv20/sridevi-da-ai/raw/main/Excel/Projects/GreenLeaf/GreenLeaf_Dashboard.png)
 
 ## Business Questions & Key Findings
 
