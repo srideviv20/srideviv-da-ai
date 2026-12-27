@@ -196,11 +196,16 @@ The following screenshot shows the output of the SQL query executed in MySQL Wor
 
 
 
-```sql
 
-SELECT * FROM branches;
+```sql
+ SELECT * FROM branches;
+
+
+```
 
 ![Branches Query Output](branches-output.png)
+
+
 
 ## 6. What I Learned
 
