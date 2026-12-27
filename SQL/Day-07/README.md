@@ -41,6 +41,7 @@ SELECT * FROM transactions LIMIT 20;
 SELECT * FROM loans LIMIT 10;
 
 SELECT COUNT(*) FROM transactions;
+```
 
 ## 4. Answers to 5 Questions
 
@@ -185,7 +186,6 @@ Based on the `DESCRIBE transactions` output:
 - **Overdue Days:** Number of delayed payment days.
 
 - **Status:** Active means the loan is ongoing.
-
 ## 5. Screenshot of Branches Query
 
 
