@@ -1,4 +1,4 @@
-# GreenLeaf Staples & Foods – Sales Analytics
+﻿# GreenLeaf Staples & Foods – Sales Analytics
 
 ## Project Details
 - **Project Name:** GreenLeaf Staples & Foods
@@ -40,6 +40,8 @@ To analyze sales, retailer performance, salesperson achievement, product perform
 - Product-wise Yearly Sales Comparison
 - Category-wise Yearly Sales Comparison
 - Interactive slicers for Year, Category, Town, Salesperson, and other available fields.
+
+![GreenLeaf Dashboard](./Excel/Projects/GreenLeaf/GreenLeaf_Dashboard.png)
 
 ## Business Questions & Key Findings
 
