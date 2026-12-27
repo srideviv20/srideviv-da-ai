@@ -41,6 +41,118 @@ To analyze sales, retailer performance, salesperson achievement, product perform
 - Category-wise Yearly Sales Comparison
 - Interactive slicers for Year, Category, Town, Salesperson, and other available fields.
 
+## Business Questions & Key Findings
+
+### Q1. Which Product Stopped Selling During 2025?
+
+- Product Name: SpiceRoute Rice
+- SKU: GL-004
+- Category: Rice
+- Brand: SpiceRoute
+- Last Month of Sales: May 2025
+
+**Finding:** SpiceRoute Rice (SKU: GL-004) recorded sales from January to May 2025. No sales were recorded from June to December 2025.
+
+**Insight:** SpiceRoute Rice was identified as the product that stopped recording sales after May 2025.
+
+### Q2. Which Salesperson Experienced the Highest Increase in Returns?
+
+- Salesperson: SP07
+
+- Highest return quarter: Q3 2024
+
+- Returns in that quarter: 20
+
+- Total returns: 44
+
+Insight: SP07 recorded a significant increase in returns during Q3 2024.
+
+### Q3. Which Product Category Had the Fastest Growth?
+
+- Category: Atta
+
+- 2024 Sales: ₹15,47,539.70
+
+- 2025 Sales: ₹30,36,079.90
+
+- Growth: 96.2%
+
+Insight: Atta was the fastest-growing product category.
+
+### Q4. How Much Does the Business Depend on Its Top 10 Retailers?
+
+- Top 10 Retailer Sales: ₹4,35,966.80
+
+- Total Sales: ₹2,62,74,924.40
+
+- Top 10 Retailer Dependency: 1.66%
+
+Insight: The top 10 retailers contributed approximately 1.66% of total sales.
+
+### Q5. Identify Seasonal Sales Peaks
+
+- Highest Sales Month: October 2025
+
+- October Sales: ₹13,80,204.30
+
+- Lowest Sales Month: July 2025
+
+- July Sales: ₹8,84,867.00
+
+Insight: October recorded the highest monthly sales in 2025.
+
+### Q6. Identify Under-Served Towns and Retailer Types
+
+- Retailer Type Distribution:
+
+- Kirana Store: 102
+
+- Medical Store: 21
+
+- Supermarket: 40
+
+- Hotel/Canteen: 25
+
+- Wholesaler: 26
+
+Insight: Kirana Stores had the highest retailer coverage, while Medical Stores had the lowest coverage.
+
+Recommendation: Explore business opportunities in towns and retailer segments with lower coverage.
+
+### Q7. Analyze On-Time and Late Delivery Performance
+
+Metric
+
+Result
+
+Total Delivered Orders
+
+4,133
+
+On-time Deliveries
+
+3,238
+
+Late Deliveries
+
+895
+
+Average Delivery Days
+
+2.67 days
+
+Late Delivery Percentage
+
+21.65%
+
+Town-wise Late Delivery Finding:
+
+- Highest late deliveries: Nellore
+
+- Late deliveries in Nellore: 328
+
+Recommendation: Investigate delivery delays in Nellore and improve delivery planning and monitoring.
+
 ## Key Management Insights
 
 ### Category Growth
@@ -71,3 +183,7 @@ To analyze sales, retailer performance, salesperson achievement, product perform
 - PivotTables and PivotCharts
 - Interactive Dashboard
 - Business Data Analysis
+
+## Conclusion
+
+This project helped analyze GreenLeaf's sales and operational performance using Excel. Data cleaning, formulas, Pivot Tables, and dashboard visualizations were used to identify business insights and support data-driven decision-making.
