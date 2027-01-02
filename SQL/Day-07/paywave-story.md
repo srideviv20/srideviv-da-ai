@@ -1,4 +1,4 @@
-# PayWave – Business Story
+# PayWave â€“ Business Story
 
 
 
@@ -74,14 +74,14 @@ erDiagram
 ## Table Relationships
 
 
-1. Users ? Transactions: One user can make many transactions.
+1. Users to Transactions: One user can make many transactions.
 
-2. Merchants ? Transactions: One merchant can receive many transactions.
+2. Merchants to Transactions: One merchant can receive many transactions.
 
-3. Campaigns ? Users: A campaign can be linked to many users.
+3. Campaigns to Users: A campaign can be linked to many users.
 
-4. Campaigns ? Transactions: A campaign can be linked to many transactions.
+4. Campaigns to Transactions: A campaign can be linked to many transactions.
 
-5. Transactions ? Refunds: A transaction can have refund records.
+5. Transactions to Refunds: A transaction can have refund records.
 
-6. Users ? Users: A user can refer other users.
+6. Users to Users: A user can refer other users.
